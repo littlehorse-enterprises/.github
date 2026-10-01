@@ -54,7 +54,7 @@ The following repositories contain the most important components of our open-sou
 - `lh-user-tasks-bridge` connects your OIDC provider to the LittleHorse Server's [User Tasks](https://littlehorse.io/docs/server/concepts/user-tasks) capability, mapping user identities to assigned tasks.
 
 <div align="center">
-<h2>What Is Business-as-Code?</h3>
+<h2>What Is Business-as-Code?</h2>
 </div>
 
 **Business-as-Code** is the practice of using code to define and orchestrate processes across multiple systems and people. Software engineers use Business-as-Code to orchestrate flows involving external SaaS APIs, microservices, event queues, agents, and human steps.
@@ -112,7 +112,7 @@ The process of running workflows in LittleHorse is simple:
 </p>
 
 <div align="center">
-<h2>FAQ</h3>
+<h2>FAQ</h2>
 </div>
 
 - [How is Business-as-Code different from Infrastructure-as-Code?](#how-is-business-as-code-different-from-infrastructure-as-code)
@@ -131,12 +131,14 @@ Infrastructure-as-Code brings governance, observability, version-control, and au
 
 ### How is Business-as-Code different from Durable Execution like Restate, DBOS, or Temporal?
 
-Business-as-Code operates at a higher level of abstraction than Durable Execution. In Durable Execution, side effects of your functions & method calls (including remote task executions on different workers) are recorded by the Durable Execution engine. In case your function fails, it can be retried, and side effects are replayed.
+Business-as-Code operates at a higher level of abstraction than Durable Execution.
 
-In contrast, in Business-as-Code, LittleHorse understands your business process. You first write code that specifies the process, which is then compiled into a computational graph (a `WfSpec`) that LittleHorse understands. There's no function that gets replayed, because the orchestration is handled by the LittleHorse Server. This enables several key features:
-* Visualization of your process graph.
-* Sending real-time events into Apache Kafka as your workflow executes.
-* Easier 
+In Durable Execution, side effects of your functions & method calls (including remote task executions on different workers) are recorded by the Durable Execution engine. In case your function fails, it can be retried, and side effects are replayed. This gives the perception of code running durably in spite of infrastructure or RPC failures.
+
+In contrast, in Business-as-Code, LittleHorse understands your business process. You first write code that specifies the process, which is then compiled into a computational graph (a `WfSpec`) that LittleHorse understands. There's no function that gets replayed, because the orchestration is handled by the LittleHorse Server. This enables several key advantages:
+* **LittleHorse generates a visual representation of your end-to-end process.** This allows business stakeholders to review business processes, and makes it easier to understand code your agents wrote.
+* **Business-as-Code turns workflow executions into real-time business insights.** Because LittleHorse understands the end-to-end business flow, it can send real-time events into Apache Kafka as your workflow makes progress. These events can be exported into analytics systems or used to detect anomalies and trigger other workflows.
+* **Composable, cross-team workflows.** LittleHorse natively catalogs task signatures and data structures, enabling compile-time checks on task invocations. This enables safer composition of multiple teams' services into cross-domain workflows.
 
 Our founder, Colt McNealy, wrote a detailed blog comparing Business-as-Code and durable execution. Read it [on our website](https://littlehorse.io/blog/beyond-durable-execution).
 
