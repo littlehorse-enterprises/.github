@@ -36,14 +36,14 @@ LittleHorse Enterprises also provides an enterprise platform for Business-as-Cod
 The following repositories contain the most important components of our open-source platform (and they are also crucial components of our _Saddle Command Center_ product).
 
 <div align="center">
-<kbd><a href="https://github.com/littlehorse-enterprises/littlehorse"><img src="https://github.githubassets.com/favicons/favicon.png" width="14" alt="GitHub"> <strong>CORE: littlehorse</strong></a></kbd>
+<kbd><a href="https://github.com/littlehorse-enterprises/littlehorse"><img src="https://github.githubassets.com/favicons/favicon.png" width="14" alt="GitHub"> <strong> LittleHorse Server</strong></a></kbd>
 
 <br/>
 
-<kbd><a href="https://github.com/littlehorse-enterprises/lh-agent-connector"><img src="https://github.githubassets.com/favicons/favicon.png" width="14" alt="GitHub"> lh-agent-connector</a></kbd>
-<kbd><a href="https://github.com/littlehorse-enterprises/lh-quarkus"><img src="https://github.githubassets.com/favicons/favicon.png" width="14" alt="GitHub"> lh-quarkus</a></kbd>
-<kbd><a href="https://github.com/littlehorse-enterprises/lh-kafka-connect"><img src="https://github.githubassets.com/favicons/favicon.png" width="14" alt="GitHub"> lh-kafka-connect</a></kbd>
-<kbd><a href="https://github.com/littlehorse-enterprises/lh-user-tasks-bridge"><img src="https://github.githubassets.com/favicons/favicon.png" width="14" alt="GitHub"> lh-user-tasks-bridge</a></kbd>
+<kbd><a href="https://github.com/littlehorse-enterprises/lh-agent-connector"><img src="https://github.githubassets.com/favicons/favicon.png" width="14" alt="GitHub"> Agent Task Worker</a></kbd>
+<kbd><a href="https://github.com/littlehorse-enterprises/lh-quarkus"><img src="https://github.githubassets.com/favicons/favicon.png" width="14" alt="GitHub"> Quarkus Extension</a></kbd>
+<kbd><a href="https://github.com/littlehorse-enterprises/lh-kafka-connect"><img src="https://github.githubassets.com/favicons/favicon.png" width="14" alt="GitHub"> Kafka Connectors</a></kbd>
+<kbd><a href="https://github.com/littlehorse-enterprises/lh-user-tasks-bridge"><img src="https://github.githubassets.com/favicons/favicon.png" width="14" alt="GitHub"> User Tasks Bridge</a></kbd>
 </div>
 
 
