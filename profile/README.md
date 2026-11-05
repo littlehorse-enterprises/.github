@@ -30,6 +30,12 @@ LittleHorse Enterprises also provides an enterprise platform for Business-as-Cod
 </div>
 
 <div align="center">
+<h3>Business-as-Code in Action</h3>
+</div>
+
+The **[Flights Demo](https://github.com/littlehorse-enterprises/lh-flights-demo)** uses LittleHorse & Business-as-Code to unify events, agents, and business processes with a use-case we've all experienced before: re-booking flights when you miss your connection. Only this time, it's an autonomous and agentic process!
+
+<div align="center">
 <h3>Our Open Platform</h3>
 </div>
 
