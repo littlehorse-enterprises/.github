@@ -49,7 +49,7 @@ The following repositories contain the most important components of our open-sou
 <kbd><a href="https://github.com/littlehorse-enterprises/lh-agent-connector"><img src="https://github.githubassets.com/favicons/favicon.png" width="14" alt="GitHub"> Agent Task Worker</a></kbd>
 <kbd><a href="https://github.com/littlehorse-enterprises/lh-quarkus"><img src="https://github.githubassets.com/favicons/favicon.png" width="14" alt="GitHub"> Quarkus Extension</a></kbd>
 <kbd><a href="https://github.com/littlehorse-enterprises/lh-kafka-connect"><img src="https://github.githubassets.com/favicons/favicon.png" width="14" alt="GitHub"> Kafka Connectors</a></kbd>
-<kbd><a href="https://github.com/littlehorse-enterprises/lh-user-tasks-bridge"><img src="https://github.githubassets.com/favicons/favicon.png" width="14" alt="GitHub"> User Tasks Bridge</a></kbd>
+<kbd><a href="https://github.com/littlehorse-enterprises/lh-business-console"><img src="https://github.githubassets.com/favicons/favicon.png" width="14" alt="GitHub"> Business Console</a></kbd>
 </div>
 
 
@@ -57,7 +57,7 @@ The following repositories contain the most important components of our open-sou
 - `lh-agent-connector` contains a pre-built Task Worker that uses LangChain to implement the [Decision Worker Pattern](https://littlehorse.io/blog/decision-workers).
 - `lh-quarkus` contains Quarkus extensions to make it really easy to write LittleHorse applications in Java.
 - `lh-kafka-connect` contains Connectors for Apache Kafka Connect to start `WfRun`s and post `ExternalEvent`s in the LittleHorse Server.
-- `lh-user-tasks-bridge` connects your OIDC provider to the LittleHorse Server's [User Tasks](https://littlehorse.io/docs/server/concepts/user-tasks) capability, mapping user identities to assigned tasks.
+- `lh-business-console` helps business experts run and monitor LittleHorse workflows, understand the data they produce, and use their existing OIDC identities to complete assigned User Tasks.
 
 <div align="center">
 <h2>What Is Business-as-Code?</h2>
